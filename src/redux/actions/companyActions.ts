@@ -1,0 +1,1 @@
+export const changeCompany = () => ({ type: 'CHANGE_COMPANY' });
